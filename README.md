@@ -1,14 +1,14 @@
 <pre>
-<b>yaocccc@github:~$</b> whoami
+$ <b>whoami</b>
 yaocccc -- linux / terminal addict, nvim power user, vibe coder
 
-<b>yaocccc@github:~$</b> cat ~/.config/stack
+$ <b>cat</b> ~/.config/stack
 wm=dwm  shell=zsh  editor=nvim  agent=mogu
 
-<b>yaocccc@github:~$</b> ls -l ~/links
+$ <b>ls</b> -l ~/links
 blog -> <a href="https://yaocc.cc">https://yaocc.cc</a>
 
-<b>yaocccc@github:~$</b> ls -l ~/repos
+$ <b>ls</b> -l ~/repos
 <b>STAR FORK  REPO</b>
 
 <i># ai / agent</i>
@@ -22,10 +22,10 @@ blog -> <a href="https://yaocc.cc">https://yaocc.cc</a>
   32   10  <a href="https://github.com/yaocccc/wallpaper">wallpaper</a>  wallpapers
   27    2  <a href="https://github.com/yaocccc/yaocccc">yaocccc</a>    this page
 
-<b>yaocccc@github:~$</b> crontab -l
+$ <b>crontab</b> -l
 0 0 * * * <a href="https://github.com/yaocccc/yaocccc/blob/master/.github/workflows/up.yml">up.yml</a>  <i># refresh stars / forks daily</i>
 
-<b>yaocccc@github:~$</b> echo '"" &lt;&gt; = [] ? : * / HI WORLD;'
+$ <b>echo</b> '"" &lt;&gt; = [] ? : * / HI WORLD;'
 "" &lt;&gt; = [] ? : * / HI WORLD;
-<b>yaocccc@github:~$</b> _
+$ _
 </pre>
