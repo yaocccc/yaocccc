@@ -1,4 +1,4 @@
-cp terminal.template.svg _terminal.svg
+cp README.template.md _README.md
 
 _stat() {
     repo=$1
@@ -8,8 +8,8 @@ _stat() {
     # 仓库尚未公开时显示 -
     [ "$(echo $r | jq -r '.message')" = "Not Found" ] && star=0 fork=0 && s=- || s=
     echo "$repo,$star,$fork"
-    [ "$star" -ge 0 ] && sed -i "s|{$repo/star}|$(printf '%4s' "${s:-$star}")|g" _terminal.svg || exit 0
-    [ "$fork" -ge 0 ] && sed -i "s|{$repo/fork}|$(printf '%4s' "${s:-$fork}")|g" _terminal.svg || exit 0
+    [ "$star" -ge 0 ] && sed -i "s|{$repo/star}|$(printf '%4s' "${s:-$star}")|g" _README.md || exit 0
+    [ "$fork" -ge 0 ] && sed -i "s|{$repo/fork}|$(printf '%4s' "${s:-$fork}")|g" _README.md || exit 0
 }
 
 _stat yaocccc/pi
@@ -19,6 +19,4 @@ _stat yaocccc/nvim
 _stat yaocccc/omz
 _stat yaocccc/wallpaper
 _stat yaocccc/yaocccc
-sed 's|{theme}|dark|' _terminal.svg > terminal-dark.svg
-sed 's|{theme}|light|' _terminal.svg > terminal-light.svg
-rm _terminal.svg
+mv _README.md README.md
