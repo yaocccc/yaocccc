@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./terminal.svg" alt="yaocccc -- linux / terminal addict, nvim power user, vibe coder">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./terminal-dark.svg">
+    <img src="./terminal-light.svg" alt="yaocccc -- linux / terminal addict, nvim power user, vibe coder">
+  </picture>
 </p>
 
 <p align="center">

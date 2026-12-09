@@ -19,4 +19,6 @@ _stat yaocccc/nvim
 _stat yaocccc/omz
 _stat yaocccc/wallpaper
 _stat yaocccc/yaocccc
-mv _terminal.svg terminal.svg
+sed 's|{theme}|dark|' _terminal.svg > terminal-dark.svg
+sed 's|{theme}|light|' _terminal.svg > terminal-light.svg
+rm _terminal.svg

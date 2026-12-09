@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="704" viewBox="0 0 760 704" role="img" aria-label="yaocccc's tty">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="704" viewBox="0 0 760 704" class="dark" role="img" aria-label="yaocccc's tty">
   <style>
     /* linux console palette: bold is a brighter color, not a heavier font */
+    .dark  { --bg:#000000; --fg:#aaaaaa; --w:#ffffff; --c:#777777; --u:#55ff55; --d:#5c8cff; --l:#55ffff; --k:#ff77ff; --n:#ffff55; }
+    .light { --bg:#f6f8fa; --fg:#57606a; --w:#1f2328; --c:#8c959f; --u:#1a7f37; --d:#0969da; --l:#1b7c83; --k:#8250df; --n:#9a6700; }
     text { font: 14px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-           fill: #aaaaaa; white-space: pre; }
-    .w { fill: #ffffff; }
-    .c { fill: #777777; }
-    .u { fill: #55ff55; }
-    .d { fill: #5c8cff; }
-    .l { fill: #55ffff; }
-    .k { fill: #ff77ff; }
-    .n { fill: #ffff55; }
-    .cur { fill: #ffffff; animation: blink 1s steps(1) infinite; }
+           fill: var(--fg); white-space: pre; }
+    .w { fill: var(--w); }
+    .c { fill: var(--c); }
+    .u { fill: var(--u); }
+    .d { fill: var(--d); }
+    .l { fill: var(--l); }
+    .k { fill: var(--k); }
+    .n { fill: var(--n); }
+    .cur { fill: var(--w); animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
-  <rect width="760" height="704" fill="#000000"/>
+  <rect width="760" height="704" fill="var(--bg)"/>
   <text x="16" y="28">github.com (tty1)</text>
   <text x="16" y="68">github login: <tspan class="w">yaocccc</tspan></text>
   <text x="16" y="88">Password: </text>
