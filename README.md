@@ -13,7 +13,7 @@ $ <b>ls</b> -l ~/repos
 
 <i># ai / agent</i>
    7    1  <a href="https://github.com/yaocccc/pi">pi</a>         pi coding agent config
-   0    0  <a href="https://github.com/yaocccc/mogu">mogu</a>       open-source agent orchestrator: daemon + TUI client (WIP)
+   1    0  <a href="https://github.com/yaocccc/mogu">mogu</a>       open-source agent orchestrator: daemon + TUI client (WIP)
 
 <i># linux / terminal</i>
  291  127  <a href="https://github.com/yaocccc/dwm">dwm</a>        tiling window manager
