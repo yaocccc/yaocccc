@@ -17,7 +17,7 @@ $ <b>ls</b> -l ~/repos
 
 <i># linux / terminal</i>
  291  126  <a href="https://github.com/yaocccc/dwm">dwm</a>        tiling window manager
- 201   36  <a href="https://github.com/yaocccc/nvim">nvim</a>       personal nvim config
+ 201   37  <a href="https://github.com/yaocccc/nvim">nvim</a>       personal nvim config
   50   24  <a href="https://github.com/yaocccc/omz">omz</a>        forked from oh my zsh
   32   10  <a href="https://github.com/yaocccc/wallpaper">wallpaper</a>  wallpapers
   27    2  <a href="https://github.com/yaocccc/yaocccc">yaocccc</a>    this page
